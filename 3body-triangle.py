@@ -28,12 +28,6 @@ initial_conditions = np.array([
     v1, v2, v3
 ]).ravel()
 
-# 초기 조건 벡터로 변환
-initial_conditions = np.array([
-    p1, p2, p3,
-    v1, v2, v3
-]).ravel()
-
 # ------------------------------------------------------------------- #
 
 def system_odes(t, S, m1, m2, m3):
